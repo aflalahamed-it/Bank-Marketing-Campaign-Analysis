@@ -1,5 +1,5 @@
 /*
-Step 3 – SQL Server Database Creation and Analysis
+Task 3 – SQL Server Database Creation and Analysis
 
 3.1 – Prepare the cleaned CSV file
 3.2 – Create the database in SSMS
